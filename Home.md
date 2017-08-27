@@ -2,7 +2,6 @@
 [1. What Is Unicorn?](#what-is-unicorn?)  
 [2. Mission](#mission)  
 [3. Vision](#vision)  
-The vision of unicorn is...  
 ## What Is Unicorn?
 Unicorn is...  
 ## Mission
