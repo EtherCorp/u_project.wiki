@@ -8,12 +8,14 @@ To ensure that the system meets the needs of users, a technology architecture di
 (Para asegurar que el sistema satisfaga las necesidades de los usuarios, se genera un diagrama de arquitectura de tecnologías, con el que se busca representar el funcionamiento e interacción entre las distintas tecnologías, a utilizar en el desarrollo, esclareciendo el manejo de la carga y flujos de los datos, que realizara el sistema.)
 
 - Front-end
- -React
+  -React
 - Back-end
- -Ruby on Rails
+  -Ruby on Rails
 - BD
- -PostgreSQL
- -MongoDB
+  -PostgreSQL
+  -MongoDB
+
+
 ![Diagrama tecnologías]()
 
 
