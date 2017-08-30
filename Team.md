@@ -1,4 +1,7 @@
 # TEAM
+## Tech Leader
+Gerardo Zuñiga
+## Software Engineer
 1. Alexis Casanueva
 2. Javiera Saez
 3. Diego Polanco
@@ -8,6 +11,3 @@
 7. Mario Alvarez
 8. Kevin Alvarez
 9. Israel Martínez
-## Tech Leader
-Gerardo Zuñiga
-## Software Engineer
