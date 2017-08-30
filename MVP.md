@@ -1,5 +1,6 @@
-1. Maintain a record of the "Movements" of patients attended by professionals (Availability and access to information).
- 1.1 Attention Records
- 1.2 Medical Examination Records (Medical Report)
- 1.3 License Records
- 1.4 Prescription Records
+1.1: Attention Records 
+2: Safeguard the privacy of the user and access to their data.
+3.1: Professional admission and correct validation
+4: Have a Registry / Portal for patients
+5: Be able to store continuously and without loss, the information  
+6: Be able to support a high amount of queries per second
