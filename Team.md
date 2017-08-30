@@ -1,8 +1,8 @@
 ## Tech Leader
-Gerardo Zuñiga
+Gerardo Zúñiga
 ## Software Engineer
-- Kevin Alvarez
-- Mario Alvarez
+- Kevin Álvarez
+- Mario Álvarez
 - Alexis Casanueva
 - Israel Martínez
 - Luis Migryk
