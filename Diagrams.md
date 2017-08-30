@@ -1,6 +1,6 @@
 1. [Technology architecture diagram](#technology-architecture-diagram)
 1. [Sequence diagram](#sequence-diagram)
-1. [Relational model](#relational-model) 
+1. [Relational model](#relational-model)
 
 ## Technology architecture diagram
 To ensure that the system meets the needs of users, a technology architecture diagram is generated, which seeks to represent the operation and interaction between different technologies to be used in the development, Clarifying the handling of the load and flows of the data, that will realize the system.
@@ -16,7 +16,7 @@ To ensure that the system meets the needs of users, a technology architecture di
   * MongoDB
 
 
-![Diagrama tecnologías (imagen)]()
+![Tech Diagram](img/TechDiagram.png)
 
 
 ## Sequence diagram  
