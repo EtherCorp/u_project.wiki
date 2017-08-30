@@ -16,7 +16,7 @@ To ensure that the system meets the needs of users, a technology architecture di
   * MongoDB
 
 
-![Diagrama tecnologías]()
+![Diagrama tecnologías (imagen)]()
 
 
 ## Sequence diagram  
