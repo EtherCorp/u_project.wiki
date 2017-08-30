@@ -39,7 +39,6 @@ To ensure that the system meets the needs of users, a technology architecture di
 )
 
 ### Data Collection Secuence
-Este diagrama se debe volver a hacer por un typo en el titulo
 ![Data Collection Sequence](img/CollectorSequence.png)
 
 
