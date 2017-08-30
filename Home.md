@@ -1,4 +1,4 @@
-![Unicorn](https://github.com/Netflix/Hystrix/blob/master/hystrix-dashboard/src/main/webapp/images/hystrix-logo-tagline-tiny.png)  
+![Unicorn]()  
 [1. The problem](#the-problem)  
 [2. What Is Unicorn?](#what-is-unicorn)  
 [3. Mission](#mission)  
