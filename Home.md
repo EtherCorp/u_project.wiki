@@ -1,4 +1,4 @@
-![Unicorn](https://i.pinimg.com/736x/0e/3d/f6/0e3df60cabeec611be2872b82db57458--unicorn-club-cute-unicorn.jpg)  
+![Unicorn](https://github.com/Netflix/Hystrix/blob/master/hystrix-dashboard/src/main/webapp/images/hystrix-logo-tagline-tiny.png)  
 [1. The problem](#the-problem)  
 [2. What Is Unicorn?](#what-is-unicorn)  
 [3. Mission](#mission)  
