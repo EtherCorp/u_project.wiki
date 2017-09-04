@@ -1,8 +1,8 @@
-#EPICS
+# EPICS
 
 1. Maintain a record of the "Movements" of patients attended by professionals (Availability and access to information).
-	1. Attention Records
-	1. Medical Exam Records (Medical Report)
+   1. Attention Records
+   1. Medical Exam Records (Medical Report)
 	1. License Records
 	1. Prescription Records
 1. Safeguard the privacy of the user and access to their data.
@@ -17,7 +17,7 @@
 	1. Third-party medical information translation system towards unicorn (persistent and scalable)
 1. Be able to support a high amount of queries per second and continuous growth of users, records, etc.
 
-#MVP
+# MVP
 
 1. Attention Records 
 2.  Safeguard the privacy of the user and access to their data.
