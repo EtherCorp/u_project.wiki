@@ -6,7 +6,8 @@
 	1. License Records
 	1. Prescription Records
 1. Safeguard the privacy of the user and access to their data.
-	1."Unique key" to give permissions to the Unicorn (store information and management for availability of the same)
+
+	1. >Unique key to give permissions to the Unicorn (store information and management for availability of the same)
 	1. Temporary Tokens to give permissions (example: 24 hours for consultation)
 1. Have a Registry / Portal of health professionals (To be able to register and identify the movements of professionals)
 	1. Professional admission and correct validation(By means of the doctor id)
