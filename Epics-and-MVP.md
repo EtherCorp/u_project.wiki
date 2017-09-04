@@ -1,8 +1,8 @@
 # EPICS
 
 **1.** Maintain a record of the "Movements" of patients attended by professionals (Availability and access to information).
-   1. Attention Records
-   1. Medical Exam Records (Medical Report)
+        1. Attention Records
+        1. Medical Exam Records (Medical Report)
 	1. License Records
 	1. Prescription Records
 **1.** Safeguard the privacy of the user and access to their data.
