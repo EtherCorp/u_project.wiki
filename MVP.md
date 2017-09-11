@@ -27,7 +27,7 @@
 6. Be able to store continuously and without loss, the information collected from medical centers with heterogeneous information.(High availability and persistence of data received)
    1. Third-party medical information translation system towards unicorn (persistent and scalable)
 
-7. Be able to support a high amount of queries per second and continuous growth of users, records, etc.
+7. Being able to support a number of queries per second equivalent to 50% of the Chilean population and support the continuous growth of users, registries, etc.
 
 ## MVP
 
