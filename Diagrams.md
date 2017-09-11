@@ -44,3 +44,5 @@ To ensure that the system meets the needs of users, a technology architecture di
 
 
 ## Relational Model
+
+### Dictionary
