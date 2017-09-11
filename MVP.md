@@ -2,10 +2,10 @@
 
 ## EPics
 1. Maintain a record of the "Movements" of patients attended by professionals (Availability and access to information).
- 1. Attention Records.
- 1. Medical Exam Records (Medical Report).
- 1. License Records.
- 1. Prescription Records.
+   1. Attention Records.
+   1. Medical Exam Records (Medical Report).
+   1. License Records.
+   1. Prescription Records.
 
 2. Safeguard the privacy of the user and access to their data.
  a. "Unique key" to give permissions to the Unicorn (store information and management for availability of the same).
