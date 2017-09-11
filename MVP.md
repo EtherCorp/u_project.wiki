@@ -1,6 +1,6 @@
 # Epics and MVP
 
-## EPics
+## Epics
 1. Maintain a record of the "Movements" of patients attended by professionals (Availability and access to information).
    1. Attention Records.
    1. Medical Exam Records (Medical Report).
