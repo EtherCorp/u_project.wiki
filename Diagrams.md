@@ -44,5 +44,69 @@ To ensure that the system meets the needs of users, a technology architecture di
 
 
 ## Relational Model
+In our application we need to persist important data related to the solution that support all the requeriments, for this we use a Relational Database to store it.
+
+![Unicorn Database Diagram](img/BDDiagram.png)
 
 ### Dictionary
+For a better understanding of the diagram, here can be found the description of the most important tables and their attributes.
+
+**patients:** Entity representing the users that access the services of a professional.
+* **rut:** Number that represents the unique rol of a person, in this case, the patient.
+* **name:** Name of the patient.
+* **last_name:** Last name of the patient.
+* **age:** Age of the patient.
+
+**professionals:** Entity representing the users who are health professionals, who deliver services.
+* **rut:** Number that represents the unique rol of a person, in this case, the professional.
+* **name:** Name of the professional.
+* **last_name:** Last name of the professional.
+* **age:** Age of the professional.
+* **nationality:** Nationality of the professional.
+* **job_title:** Professional title.
+* **grant_date:** Date when the professional was granted his title.
+* **granting_entity:** Entity that granted the professional the title.
+* **speciality:** Speciality of the professional.
+* **registration_number:** Number of the registration of the professional.
+* **registration_date:** Date of the registration of the professional.
+* **freelance:** This field indicates if the professional works as a freelance or not.
+* **email:** E-mail of the professional.
+* **phone:** Phone of the professional.
+
+**permissions:** Data of all permissions that are delivered and recieved between a patient and a professional.
+* **date:** Date when the permission was confirmed.
+* **expiration:** Date when the permission given expires.
+
+**consults:** Data of all consults done between patients and professionals.
+* **date:** Date when the consult was done.
+* **reason:** Reason of the consult.
+* **symptoms:** Symptoms of the patient at the moment of the consult.
+* **observations:** Observations of the consult, related to the patient's state.
+
+**movements:** Data of all movements done.
+* **type:** Type of the movements, this can be: *Exam*, *Prescription*, *Diagnostic*, *License*, *Procedure*, *Other*.
+
+**movement_details:** Specific data of movements, stored as key-value.
+* **key:** Key of a data.
+* **value:** Value of a data.
+
+**documents:** Data of all documents stored.
+* **doc_id:** ID of the document in the Document-Database.
+
+**access:** Access granted in the permissions.
+* **access_type:** Type of access granted.
+
+**medical_centers:** Data of medical centers in which registered professionals works.
+* **name:** Name of the medical center.
+* **address:** Address of the medical center.
+
+**connection_tokens:** Connection tokens that grants to medical centers access to data.
+* **token:** Token granted to medical center.
+* **expiration:** Date when the token given expires.
+
+**measurements:** Data of measurements related to system state (Not related to solution).
+* **value:** Value of the measure.
+* **timestamp:** timestamp of the moment the measure was done.
+
+**metrics:** Access granted in the permissions.
+* **metric_name:** Name of the metric.
