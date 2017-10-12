@@ -1,4 +1,3 @@
-![Unicorn]()  
 [1. The problem](#the-problem)  
 [2. What Is Unicorn?](#what-is-unicorn)  
 [3. Mission](#mission)  
