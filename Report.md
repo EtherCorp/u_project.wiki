@@ -6,7 +6,7 @@
 4. [What is coming?](#what-is-coming?) 
 
 
-##Sprint Backlog
+## Sprint Backlog
 
 US31: As medical center, i want to send information to the system in real time
 
