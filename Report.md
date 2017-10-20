@@ -14,7 +14,7 @@ US31: As medical center, i want to send information to the system in real time
 In the course of sprint 1 Unicorn team could make the following features:
 
 * Develop a script that simulates a medical center (Send data to our [Medical Connection API](https://github.com/EtherCorp/u_medical_connection))
-* Medical Center API, that
+* Medical Center API, which receive centers' data and processes it, so it can be interpreted by the main system
 * Unicorn API safely exposing the Model layer, allowing to save and retrieve the information
 
 ## What we lacked
