@@ -16,7 +16,7 @@ In addition, we're using the followings databases:
 - PostgreSQL 9.6.5
 - Redis 4
 
-For Git, we're using HubFlow (more in [repository section](#repository)). You can download it [here](https://datasift.github.io/gitflow/TheHubFlowTools.html)
+For Git, we're using HubFlow (more in [workflow section](#workflow)). You can download it [here](https://datasift.github.io/gitflow/TheHubFlowTools.html)
 
 ## Repositories
 
