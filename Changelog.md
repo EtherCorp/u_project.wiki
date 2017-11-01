@@ -1,5 +1,6 @@
-[1. Unicorn](#unicorn)  
-[2. Medical Connection](#medical-connection)  
+
+1. [Unicorn](#unicorn)  
+1. [Medical Connection](#medical-connection)  
 
 
 # Unicorn

@@ -1,4 +1,4 @@
-# Project Information
+## Project Information
 
 * [Home](https://github.com/EtherCorp/u_project/wiki)
 * [Diagrams](https://github.com/EtherCorp/u_project/wiki/Design)
@@ -6,6 +6,7 @@
 * [Sprint Reports](https://github.com/EtherCorp/u_project/wiki/Report)
 * [Changelog](https://github.com/EtherCorp/u_project/wiki/Changelog)
 
-# Developers
+## Developers
 
+* [The Developer Guide](https://github.com/EtherCorp/u_project/wiki/Developer-Guide)
 * [Team](https://github.com/EtherCorp/u_project/wiki/Team)

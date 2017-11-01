@@ -4,14 +4,23 @@
 
 Gerardo Zúñiga
 
-## Software Engineer
+## Current Members
 
-- Kevin Álvarez
 - Mario Álvarez
-- Alexis Casanueva
+- Sebastian Cerda
+- Hector Fuentealba
 - Israel Martínez
-- Luis Migryk
 - Diego Polanco
-- Javiera Saez
+- Sebastian Reinoso
+- Mauricio Rojas
+- Isaias Sánchez
+- Cristian Sepúlveda
 - Christian Vidal
 - Gerardo Zúñiga
+
+## Former Members
+
+- Kevin Álvarez
+- Alexis Casanueva
+- Luis Migryk
+- Javiera Saez

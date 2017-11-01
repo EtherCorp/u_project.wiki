@@ -32,7 +32,7 @@
 
 ## MVP
 
-1. Attention Records. 
+1. Attention Records.
 1. Safeguard the privacy of the user and access to their data.
 1. Professional admission and correct validation.
 1. Have a Registry / Portal for patients.
