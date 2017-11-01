@@ -46,6 +46,8 @@ So, let's work
   - `git hf init`
 - Have fun
 
+Mini cheatsheet
+
 - If you want to work in a feature
   - `git hf feature start <feature name>`
 - If you want to work in another branch
@@ -69,6 +71,8 @@ Now the real workflow:
   - ...Push to origin
     - `git hf push`
 - Done, and ready to request a pull
+- After your pull request has been approved and merged, delete the feature branch
+  - `git hf feature finish <branch name>`
 
 ### Pull requests
 
