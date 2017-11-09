@@ -21,11 +21,17 @@ In the course of sprint 6 Unicorn team made the following features:
 
 * [Medical Connection](https://github.com/EtherCorp/u_medical_connection)
   * Medical Center API, which receive centers' data and processes it, so it can be interpreted by the main system
-  * Implement the complete flow for new request patients data, generate with [Faker](https://github.com/EtherCorp/u_fake_center/). The flow is faker request patients (an others), request persistence, start dispatcher workers to post data to u_project and cron-jobs for recovery and post Pending request to u_project
+  * Implement the complete flow for new request patients data, generate with [Faker](https://github.com/EtherCorp/u_fake_center/). The flow is faker request patients (an others), request persistence, start dispatcher workers to post data to u_project
+  * Cron-jobs for recovery and post Pending request to u_project
   * Lots of refactoring
 
 * [Faker](https://github.com/EtherCorp/u_fake_center/)
   * Develop a standalone script that simulates a medical center (Send data to our [Medical Connection API](https://github.com/EtherCorp/u_medical_connection))
+
+### what was not done
+
+* File uploads
+* Replicate the flow of medical connection for all requests
 
 ### What is pending
 
