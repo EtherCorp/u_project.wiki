@@ -3,7 +3,8 @@
 * [Home](https://github.com/EtherCorp/u_project/wiki)
 * [Diagrams](https://github.com/EtherCorp/u_project/wiki/Design)
 * [MVP](https://github.com/EtherCorp/u_project/wiki/MVP)
-* [Sprint Reports](https://github.com/EtherCorp/u_project/wiki/Report)
+* [Sprint 4 Report](https://github.com/EtherCorp/u_project/wiki/Report)
+* [Sprint 6 Report](https://github.com/EtherCorp/u_project/wiki/Spring-6-Report)
 * [Changelog](https://github.com/EtherCorp/u_project/wiki/Changelog)
 
 ## Developers
