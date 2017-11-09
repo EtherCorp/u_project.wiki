@@ -20,7 +20,7 @@ In the course of sprint 6 Unicorn team could make the following features:
 
 ### What we lacked
 
-* Complete the flow for others request, using this release.
+* u_medical_connection: Complete the flow for others request types using this release.
 
 ### What is coming
 
