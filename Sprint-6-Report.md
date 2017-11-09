@@ -16,7 +16,7 @@
 In the course of sprint 6 Unicorn team could make the following features:
 
 * Implement a token-based verification system for the medical centers
-* Implement complete flow for new request patients data, persistence, dispatcher workers and cron-jobs for recovery and send Pending request.
+* u_medical_connection: Implement and test the complete flow for new request patients data, generate with u_faker_center. The flow is faker request patients (an others), request persistence, start dispatcher workers to post data to u_project and cron-jobs for recovery and post Pending request to u_project.
 
 ### What we lacked
 
