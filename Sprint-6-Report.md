@@ -16,10 +16,11 @@
 In the course of sprint 6 Unicorn team could make the following features:
 
 * Implement a token-based verification system for the medical centers
+* Implement complete flow for new request patients data, persistence, dispatcher workers and cron-jobs for recovery and send Pending request.
 
 ### What we lacked
 
-
+* Complete the flow for others request, using this release.
 
 ### What is coming
 
