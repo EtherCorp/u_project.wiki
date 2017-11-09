@@ -28,7 +28,7 @@ In the course of sprint 6 Unicorn team made the following features:
 * [Faker](https://github.com/EtherCorp/u_fake_center/)
   * Develop a standalone script that simulates a medical center (Send data to our [Medical Connection API](https://github.com/EtherCorp/u_medical_connection))
 
-### what was not done
+### What was not done
 
 * File uploads
 * Replicate the flow of medical connection for all requests
