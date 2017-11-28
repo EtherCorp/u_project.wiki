@@ -2,7 +2,6 @@
 
 ## Sprint 7
 
-1. [Sprint Backlog](#sprint-backlog)
 1. [What was done](#what-was-done)
 1. [What we lacked](#what-we-lacked)
 1. [What is coming?](#what-is-coming)
